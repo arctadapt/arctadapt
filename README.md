@@ -2,7 +2,7 @@
 
 I build backend APIs, full-stack web applications, and developer tools with a focus on practical workflows, maintainability, and software quality. My work spans academic and school operations, inventory management, career services, e-commerce, and security-conscious tooling.
 
-## Selected projects
+## Selected projects 🧩
 
 | Project | Description | Links |
 | --- | --- | --- |
@@ -14,7 +14,9 @@ I build backend APIs, full-stack web applications, and developer tools with a fo
 | Étudiant | Online snack ordering platform with a product catalog, WhatsApp checkout, and menu administration. | [Repository](https://github.com/arctadapt/Etudiant) · [Demo](https://etudiant-ux.vercel.app/) |
 | Arctify | Experimental Spotify client customization project for Windows, aimed at reducing ads, with local resources and a documented static security review. Installer security has not been independently verified. | [Security review](https://github.com/arctadapt/Arctify/blob/main/docs/scanner.md) |
 
-## Technical skills
+## Technical skills 🛠️
+
+![Technology stack: Node.js, Express, PHP, Laravel, JavaScript, TypeScript, React, Next.js, Vite, Tailwind, Bootstrap, PostgreSQL, MySQL, Python, PowerShell, Git, GitHub, Postman, Vercel, Figma and VS Code](https://skillicons.dev/icons?i=nodejs,express,php,laravel,js,ts,react,nextjs,vite,tailwind,bootstrap,postgres,mysql,py,powershell,git,github,postman,vercel,figma,vscode&perline=7)
 
 - **Backend:** Node.js, Express.js, PHP, Laravel, REST APIs, authentication, role-based access control.
 - **Frontend:** JavaScript, TypeScript, React, Next.js, Vite, Tailwind CSS, Bootstrap.
@@ -22,7 +24,7 @@ I build backend APIs, full-stack web applications, and developer tools with a fo
 - **Quality assurance:** API testing, unit testing, static analysis, and security review.
 - **Scripting and tools:** Python, PowerShell, Git, GitHub, Postman, Jira, Vercel, Figma, VS Code.
 
-## Links
+## Links 🔗
 
 - [Portfolio](https://v0-ssamm-dev.vercel.app/)
 - [LinkedIn](https://www.linkedin.com/in/syamihardyana/)
